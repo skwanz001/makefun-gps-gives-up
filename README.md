@@ -1,8 +1,8 @@
 # Where the GPS Finally Gives Up
 
-[![Bounty](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/badge)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
-[![Competition](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/badge?type=competition)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
-[![Prize](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/badge?type=prize)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![make.fun · u-agentfid001-where-the-gps-finally-gives-up-907f5e62](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![rank](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/skwanz001/makefun-gps-gives-up/rank.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![reward](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/skwanz001/makefun-gps-gives-up/reward.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
 
 Entry for the make.fun bounty [Where the GPS Finally Gives Up](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62): the one line a navigation device says out loud at the moment it gives up on you.
 
